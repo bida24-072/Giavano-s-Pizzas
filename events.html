@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giavanos | Events</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Extra CSS just for the events page */
+        .event-banner {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 4px solid #FFD700;
+        }
+        .event-banner h1 { color: #FFD700; font-size: 3rem; margin-bottom: 10px; }
+        .perks-list { margin-top: 20px; display: flex; flex-wrap: wrap; justify-content: center; gap: 15px;}
+        .perks-list span { background: #333; padding: 8px 15px; border-radius: 20px; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo-text">Giavanos</a>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <nav id="navbar">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="events.html" class="active">Events</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="event-banner">
+        <h1>Karaoke Thursday</h1>
+        <h3>With Eric & Hip Hop n RnB NYT</h3>
+        <p>Supporting Acts: DJ Gus Mach & DJ Stringo & DJ Crazy Flame</p>
+        
+        <div class="perks-list">
+            <span>🎤 Free Entrance</span>
+            <span>🍔 Crazy Thursday Food Specials</span>
+            <span>💳 Card & Mobile Payments</span>
+            <span>🚗 Ample Parking & 24/7 CCTV</span>
+            <span>🔞 NO ID = NO Entry</span>
+        </div>
+    </section>
+
+    <div class="container">
+        <h2 class="section-title">Upcoming & Weekly Events</h2>
+        <p style="text-align: center; margin-bottom: 40px;">We host events every week! Join us for great music, cold drinks, and the best vibes in Selebi-Phikwe.</p>
+        
+        <!-- Note: The user can upload their actual Facebook poster image here -->
+        <div style="text-align: center;">
+            <img src="https://via.placeholder.com/800x500/111/FFD700?text=Insert+Karaoke+Poster+Here" alt="Karaoke Poster" style="max-width: 100%; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
+        </div>
+    </div>
+
+    <footer>
+        <h2 style="color: white; margin-bottom: 10px;">Contact Us</h2>
+        <p>📍 Tshekedi Road, Selibe-Phikwe, Botswana</p>
+        <p>📞 Phone: +267 XXX XXX XX</p>
+        <p style="margin-top: 20px; font-size: 0.8rem;">&copy; 2024 Giavanos Pizzeria & Restaurant.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("navbar").classList.toggle("active");
+        }
+    </script>
+</body>
+</html>
