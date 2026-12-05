@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giavanos | Menu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo-text">Giavanos</a>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <nav id="navbar">
+            <a href="index.html">Home</a>
+            <a href="menu.html" class="active">Menu</a>
+            <a href="events.html">Events</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1 class="section-title">Our Menu</h1>
+        
+        <div class="grid">
+            <!-- Pizza -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pizza">
+                <div class="card-content">
+                    <h3>Gourmet Pizzas</h3>
+                    <p style="margin-top:10px; color: #666;">Freshly baked with premium toppings. Ask about our meat lovers and vegetarian options.</p>
+                </div>
+            </div>
+            <!-- Ribs & Wings -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ribs">
+                <div class="card-content">
+                    <h3>Ribs & Wings</h3>
+                    <p style="margin-top:10px; color: #666;">Perfectly grilled and seasoned. Served with our signature BBQ sauce and sides.</p>
+                </div>
+            </div>
+            <!-- Drinks -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Drinks">
+                <div class="card-content">
+                    <h3>Cold Drinks & Cocktails</h3>
+                    <p style="margin-top:10px; color: #666;">Refresh yourself with our wide selection of ice-cold beers, ciders, and mixed drinks.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <h2 style="color: white; margin-bottom: 10px;">Contact Us</h2>
+        <p>📍 Tshekedi Road, Selibe-Phikwe, Botswana</p>
+        <p>📞 Phone: +267 XXX XXX XX</p>
+        <p style="margin-top: 20px; font-size: 0.8rem;">&copy; 2024 Giavanos Pizzeria & Restaurant.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("navbar").classList.toggle("active");
+        }
+    </script>
+</body>
+</html>
