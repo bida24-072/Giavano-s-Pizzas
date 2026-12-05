@@ -23,9 +23,9 @@
     <!-- Video Hero Section -->
     <section class="video-hero">
         
-        <!-- The Video -->
-        <video autoplay loop muted playsinline id="bg-video">
-            <!-- Reliable test video of a restaurant/kitchen -->
+        <!-- The Video: Added 'poster' for Edge fallback -->
+        <video autoplay loop muted playsinline id="bg-video" poster="https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80">
+            <source src="hero-video.mp4" type="video/mp4">
             <source src="https://cdn.pixabay.com/video/2022/12/11/142924-780551631_large.mp4" type="video/mp4">
             Your browser does not support HTML video.
         </video>
