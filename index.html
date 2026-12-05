@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giavanos | Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo-text">Giavanos</a>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <nav id="navbar">
+            <a href="index.html" class="active">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="events.html">Events</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Video Hero Section -->
+    <section class="video-hero">
+        <!-- The Video: You can replace this URL with a video of the actual restaurant later -->
+        <video autoplay loop muted playsinline id="bg-video">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-hands-of-a-cook-preparing-a-dish-in-a-restaurant-41475-large.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+        </video>
+        
+        <div class="video-overlay"></div>
+        
+        <div class="hero-content">
+            <h1>Food, Drinks & Vibes</h1>
+            <p>Welcome to Giavanos Pizzeria & Restaurant in Selebi-Phikwe</p>
+            <a href="menu.html" class="btn">View Our Menu</a>
+            <a href="contact.html" class="btn btn-outline">Book a Table</a>
+        </div>
+    </section>
+
+    <footer>
+        <h2 style="color: white; margin-bottom: 10px;">Contact Us</h2>
+        <p>📍 Tshekedi Road, Selibe-Phikwe, Botswana</p>
+        <p>📞 Phone: +267 XXX XXX XX</p>
+        <p style="margin-top: 20px; font-size: 0.8rem;">&copy; 2024 Giavanos Pizzeria & Restaurant.</p>
+    </footer>
+
+    <script>
+        // Simple W3Schools style JavaScript to toggle the mobile menu
+        function toggleMenu() {
+            var nav = document.getElementById("navbar");
+            nav.classList.toggle("active");
+        }
+    </script>
+</body>
+</html>
